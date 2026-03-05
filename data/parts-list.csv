@@ -1,0 +1,58 @@
+id,category,part_name,specification,qty,source,est_cost_pkr,notes
+P001,chassis,32mm ERW tube,32mm OD x 2mm wall x 6m length (IS 1239),2,Steel market,1200,Main frame rails - 2 lengths needed
+P002,chassis,28mm ERW tube,28mm OD x 2mm wall x 6m length (IS 1239),1,Steel market,500,Cross tubes and engine mount rails
+P003,chassis,25mm ERW tube,25mm OD x 1.5mm wall x 6m length,1,Steel market,400,Bumpers and nerf bars
+P004,chassis,6mm mild steel plate,6mm thick approx 500x400mm,1,Steel market,600,Bearing mounts spindle brackets engine mount
+P005,chassis,3mm mild steel plate,3mm thick approx 500x400mm,1,Steel market,350,Gussets seat tabs brackets
+P006,chassis,1.2mm mild steel sheet,1.2mm (18ga) approx 800x600mm,1,Steel market,400,Floor pan
+P007,steering,Steering wheel,280mm kart steering wheel,1,Import/online,2500,Aftermarket kart wheel
+P008,steering,Steering shaft,20mm bright bar x 400mm,1,Steel supplier,200,Cold drawn mild steel
+P009,steering,Steering column bearings,6204-2RS (20mm ID x 47mm OD),2,Bearing shop,300,Sealed deep groove ball bearing
+P010,steering,Tie rod material,8mm mild steel round bar x 1m,1,Steel market,100,Cut to length and thread M8 both ends
+P011,steering,Rod end bearings,SA8T/K M8 male rod end,4,Bearing shop,1200,2 per tie rod
+P012,steering,Jam nuts,M8 standard hex nut,4,Fastener shop,40,Toe adjustment locking
+P013,spindle,Stub axle material,17mm EN8 ground bar x 200mm,1,Steel supplier,300,Cut 2 pieces at 95mm each
+P014,spindle,Front wheel bearings,6203-2RS (17mm ID x 40mm OD),4,Bearing shop,600,2 per front hub
+P015,spindle,Kingpin bolts,M12 x 130mm grade 10.9,2,Fastener shop,200,High strength kingpin pivot
+P016,spindle,Bronze bushings,12mm ID x 16mm OD x 15mm,4,Bearing shop,400,Kingpin pivot bushings
+P017,spindle,Front hub material,75mm mild steel round bar x 130mm,1,Steel supplier,400,Machine 2 hubs on lathe
+P018,axle,Rear axle,30mm EN8 ground bar x 1050mm,1,Steel supplier,1500,Ground and polished finish
+P019,axle,Pillow block bearings,UCP206 (30mm bore),2,Bearing shop,1600,Standard industrial pillow block
+P020,axle,Parallel keys,8mm x 7mm x 25mm DIN 6885,3,Fastener shop,150,For 3 keyway positions
+P021,axle,Rear hub material,80mm mild steel round bar x 130mm,1,Steel supplier,500,Machine 2 hubs on lathe
+P022,axle,Sprocket carrier material,100mm mild steel round bar x 20mm,1,Steel supplier,300,Machine on lathe
+P023,engine,Honda GX200 or 212cc clone,6.5 HP four-stroke engine,1,Engine dealer,35000,Or Ducar/Lifan 212cc
+P024,engine,Engine mount plate,250x200x6mm mild steel,1,From P004,0,Cut from chassis plate stock
+P025,drive,Engine sprocket,10T #420 pitch 3/4 inch bore with keyway,1,Import/motorcycle parts,500,Matches GX200 output shaft
+P026,drive,Rear sprocket,65T #420 pitch bolt-on,1,Import/online,800,4-bolt pattern
+P027,drive,Drive chain,#420 roller chain x 92 links,1,Motorcycle parts market,600,With master link included
+P028,drive,Chain tensioner roller,30mm nylon or skateboard wheel + 608 bearing,1,Hardware shop,200,Idler roller
+P029,drive,Chain guard material,1mm steel sheet 70x250mm,1,From offcuts,0,Bend to U-channel
+P030,brakes,Brake disc,200mm OD x 4mm thick steel disc,1,Fabricate or buy ATV disc,800,4-bolt mount
+P031,brakes,Brake caliper,Single piston hydraulic caliper,1,ATV parts market,1500,Chinese ATV front caliper with pads
+P032,brakes,Master cylinder,12.7mm bore motorcycle rear MC,1,Motorcycle parts shop,800,Honda CD70/CG125 rear MC
+P033,brakes,Brake line,Braided hydraulic hose M10 banjo both ends 1200mm,1,Motorcycle parts shop,600,With banjo bolts and crush washers
+P034,brakes,Brake fluid,DOT 3 or DOT 4 500ml,1,Auto parts shop,300,
+P035,controls,Throttle cable,Bicycle brake cable with housing 900mm,1,Bicycle shop,150,Universal cable
+P036,controls,Kill switch,Momentary push button NO 12V waterproof,1,Electronics shop,100,Engine kill switch
+P037,controls,Wire,18 AWG automotive wire 2m,1,Electronics shop,100,Kill switch wiring
+P038,controls,Return springs,Extension springs assorted,2,Hardware shop,200,Brake and throttle pedal return
+P039,controls,Bronze bushings,10mm ID x 14mm OD x 12mm pedal pivots,2,Bearing shop,200,Pedal pivot bushings
+P040,seat,Fiberglass kart seat,Standard medium kart seat,1,Import/online,4000,Or fabricate from aluminum
+P041,seat,Seat strut material,30mm x 3mm flat bar x 1m,1,Steel market,150,Cut 4 struts
+P042,seat,Seat stay tube,20mm OD x 1.5mm tube x 250mm,1,From tube offcuts,0,Rear seat stay
+P043,wheels,Front wheels + tires,5 inch rim with 10x4.50-5 tire,2,Kart parts or import,6000,Complete front wheel assemblies
+P044,wheels,Rear wheels + tires,5 inch rim with 11x7.10-5 tire,2,Kart parts or import,8000,Complete rear wheel assemblies
+P045,paint,Zinc primer,Zinc-rich primer 500ml,1,Paint shop,500,Surface prep
+P046,paint,Racing green paint,RAL 6005 automotive enamel 500ml,1,Auto paint shop,800,Frame color
+P047,paint,Gloss black paint,RAL 9005 automotive enamel 250ml,1,Auto paint shop,400,Bumper/accent color
+P048,paint,Clear coat,2K clear coat 250ml,1,Auto paint shop,600,Optional UV protection
+P049,hardware,Assorted fasteners,See fastener-database.csv,1,Fastener shop,2000,All bolts nuts washers
+P050,consumables,Welding wire,0.8mm MIG wire 5kg spool,1,Welding shop,1500,ER70S-6
+P051,consumables,Welding gas,CO2 or 75/25 Ar/CO2 cylinder,1,Gas supplier,1500,Rental or purchase
+P052,consumables,Cutting discs,115mm x 1mm cutting disc,10,Hardware shop,500,For angle grinder
+P053,consumables,Grinding discs,115mm flap disc 80 grit,5,Hardware shop,500,For weld cleanup
+P054,consumables,Sandpaper,120 grit sheets,10,Hardware shop,200,Surface prep
+P055,consumables,Cable ties,200mm nylon cable ties bag of 100,1,Hardware shop,100,Cable management
+,,,,,,TOTAL (excluding engine):,,~45000,
+,,,,,,TOTAL (with engine):,,~80000,

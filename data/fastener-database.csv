@@ -1,0 +1,69 @@
+id,type,size,thread,length_mm,grade,qty,location,notes
+F001,hex_bolt,M8,1.25,25,8.8,4,Steering column mount to frame,Bearing housing bolts
+F002,hex_bolt,M8,1.25,30,8.8,2,Tie rod to steering cross piece,With nyloc nut
+F003,hex_bolt,M8,1.25,30,8.8,2,Tie rod to steering arm,With nyloc nut
+F004,hex_bolt,M5,0.8,20,8.8,3,Steering wheel to shaft hub,Wheel hub bolts
+F005,nyloc_nut,M8,1.25,,8,4,Tie rod connections,All tie rod ball joints
+F006,jam_nut,M8,1.25,,8,4,Tie rod adjustment,Locking toe adjustment
+F007,flat_washer,M8,,,plain,8,Tie rod connections,Under bolt heads and nuts
+F008,hex_bolt,M12,1.75,130,10.9,2,Kingpin pivot,Through frame tabs and C-bracket
+F009,nyloc_nut,M12,1.75,,10,2,Kingpin pivot,Bottom of kingpin bolt
+F010,flat_washer,M12,,,plain,4,Kingpin pivot,Between tabs and bushings
+F011,castle_nut,M12,1.25,,8,2,Front stub axle retention,With cotter pin
+F012,cotter_pin,3.2mm,,32,,2,Front stub axle,Through castle nut and axle
+F013,hex_bolt,M12,1.75,40,8.8,4,Rear bearing mount,Pillow block to frame plate
+F014,nyloc_nut,M12,1.75,,8,4,Rear bearing mount,Under frame plate
+F015,flat_washer,M12,,,plain,8,Rear bearing mount,Under heads and nuts
+F016,grub_screw,M8,1.25,10,12.9,4,Rear wheel hub locking,2 per hub
+F017,grub_screw,M8,1.25,10,12.9,2,Sprocket carrier locking,90 deg to keyway
+F018,hex_bolt,M6,1.0,20,8.8,4,Sprocket to carrier,With nyloc nut
+F019,nyloc_nut,M6,1.0,,8,4,Sprocket to carrier,
+F020,csk_bolt,M6,1.0,16,8.8,4,Brake disc to hub,Countersunk for disc face
+F021,parallel_key,8x7mm,,25,,3,Axle keyways KW1 KW2 KW3,DIN 6885
+F022,hex_bolt,M8,1.25,35,10.9,6,Rear wheel studs,3 per rear wheel
+F023,hex_bolt,M8,1.25,25,8.8,4,Engine base to mount plate,GX200 bolt pattern
+F024,flat_washer,M8,,,plain,4,Engine mount,Under engine bolt heads
+F025,spring_washer,M8,,,plain,4,Engine mount,Between flat washer and plate
+F026,hex_bolt,M10,1.5,35,8.8,4,Engine plate to frame rails,Through slotted holes
+F027,nyloc_nut,M10,1.5,,8,4,Engine plate to frame rails,Under frame rails
+F028,flat_washer,M10,,,plain,8,Engine plate to frame,Under heads and nuts
+F029,master_link,#420,,,,,1,Chain joining,Spring clip type
+F030,hex_bolt,M8,1.25,30,8.8,1,Chain tensioner pivot,Tensioner arm pivot
+F031,hex_bolt,M8,1.25,25,8.8,1,Chain tensioner roller,Roller axle bolt
+F032,nyloc_nut,M8,1.25,,8,2,Chain tensioner,Pivot and roller
+F033,hex_bolt,M6,1.0,16,8.8,2,Chain guard mount,Guard to frame
+F034,hex_bolt,M8,1.25,25,8.8,2,Caliper bracket to frame,Brake caliper bracket
+F035,hex_bolt,M8,1.25,35,8.8,2,Caliper to bracket,Brake caliper mount
+F036,hex_bolt,M6,1.0,20,8.8,2,Master cylinder mount,MC bracket to frame
+F037,banjo_bolt,M10,1.0,,,2,Brake line fittings,Master cyl and caliper
+F038,crush_washer,M10,,,,copper,4,Banjo bolt sealing,2 per banjo bolt
+F039,clevis_pin,6mm,,25,,1,Brake pushrod to pedal,With cotter pin
+F040,cotter_pin,1.6mm,,20,,1,Brake clevis retention,
+F041,p_clip,10mm,,,,rubber_lined,6,Brake line routing,Every 200mm along frame
+F042,hex_bolt,M10,1.5,60,8.8,1,Brake pedal pivot,With bronze bushing
+F043,hex_bolt,M10,1.5,60,8.8,1,Throttle pedal pivot,With bronze bushing
+F044,nyloc_nut,M10,1.5,,8,2,Pedal pivots,Pedal retention
+F045,flat_washer,M10,,,plain,4,Pedal pivots,Under heads and nuts
+F046,bronze_bushing,10x14mm,,12,,2,Pedal pivot holes,Press fit in pedal arm
+F047,hex_bolt,M8,1.25,25,8.8,2,Pedal bracket to frame,If bolted not welded
+F048,hex_bolt,M8,1.25,30,8.8,2,Pedal stop bolts,Travel limiters
+F049,hex_bolt,M5,0.8,16,8.8,1,Throttle cable clamp,Cable to pedal arm
+F050,screw,M4,0.7,10,,2,Kill switch mount,Switch to bracket
+F051,p_clip,6mm,,,,plain,4,Throttle cable routing,Along frame rail
+F052,hex_bolt,M8,1.25,30,8.8,8,Seat struts to frame and seat,4 frame + 4 seat
+F053,nyloc_nut,M8,1.25,,8,8,Seat strut connections,
+F054,flat_washer,M8,,,plain,16,Seat strut connections,Under heads and nuts
+F055,hex_bolt,M8,1.25,25,8.8,2,Rear seat stay,Stay to frame and seat
+F056,nyloc_nut,M8,1.25,,8,2,Rear seat stay,
+F057,flat_washer,M8,,,plain,4,Rear seat stay,
+F058,csk_bolt,M5,0.8,10,8.8,12,Floor pan to frame tabs,Countersunk
+F059,hex_bolt,M8,1.25,40,8.8,4,Front bumper brackets,With nyloc nuts
+F060,nyloc_nut,M8,1.25,,8,4,Front bumper brackets,
+F061,flat_washer,M8,,,plain,8,Front bumper,Under heads and nuts
+F062,hex_bolt,M8,1.25,40,8.8,4,Rear bumper brackets,With nyloc nuts
+F063,nyloc_nut,M8,1.25,,8,4,Rear bumper brackets,
+F064,flat_washer,M8,,,plain,8,Rear bumper,Under heads and nuts
+F065,hex_bolt,M6,1.0,20,8.8,4,Nerf bar pinch bolts,2 per side
+F066,bronze_bushing,12x16mm,,15,,4,Kingpin pivot bushings,2 per spindle
+F067,extension_spring,1.5mm_wire,,60,,1,Brake pedal return,~3 N/mm rate
+F068,extension_spring,1.2mm_wire,,50,,1,Throttle pedal return,~2 N/mm rate

@@ -1,0 +1,43 @@
+label,od_mm,wall_mm,length_mm,bend_angle_deg,bend_radius_mm,qty,subsystem,notes
+M1,32,2.0,300,0,0,1,chassis,Left front side rail (N3-N7)
+M2,32,2.0,300,0,0,1,chassis,Right front side rail (N4-N8)
+M3,32,2.0,250,0,0,1,chassis,Left mid side rail (N7-N12)
+M4,32,2.0,250,0,0,1,chassis,Right mid side rail (N8-N15)
+M5,32,2.0,300,0,0,1,chassis,Left rear side rail (N12-N18)
+M6,32,2.0,300,0,0,1,chassis,Right rear side rail (N15-N21)
+M7,32,2.0,320,15,90,1,chassis,Left inner rail front-to-waist (N5-N10)
+M8,32,2.0,320,15,90,1,chassis,Right inner rail front-to-waist (N6-N11)
+M9,32,2.0,205,0,0,1,chassis,Left waist-to-seat rail (N10-N13)
+M10,32,2.0,205,0,0,1,chassis,Right waist-to-seat rail (N11-N14)
+M11,32,2.0,200,0,0,1,chassis,Left seat rail (N13-N16)
+M12,32,2.0,200,0,0,1,chassis,Right seat rail (N14-N17)
+M13,32,2.0,100,0,0,1,chassis,Left rear inner rail (N16-N19)
+M14,32,2.0,100,0,0,1,chassis,Right rear inner rail (N17-N20)
+F5,32,2.0,1800,arc,400,1,chassis,Front hoop - single piece bent to shape (N1-N2-N3-N4-N5-N6)
+R1,32,2.0,220,25,90,1,chassis,Left bearing mount upright (N19-N22)
+R2,32,2.0,220,25,90,1,chassis,Right bearing mount upright (N20-N23)
+R3,32,2.0,400,0,0,1,chassis,Rear bearing cross tube (N22-N23)
+R4,32,2.0,400,15,90,1,chassis,Left rear diagonal brace (N18-N22)
+R5,32,2.0,400,15,90,1,chassis,Right rear diagonal brace (N21-N23)
+C1,28,2.0,270,0,0,1,chassis,Front left cross brace (N3-N5)
+C2,28,2.0,270,0,0,1,chassis,Front right cross brace (N4-N6)
+C3,28,2.0,570,0,0,1,chassis,Steering column cross tube L (N7-N9)
+C4,28,2.0,570,0,0,1,chassis,Steering column cross tube R (N9-N8)
+C5,28,2.0,300,0,0,1,chassis,Waist cross tube (N10-N11)
+C6,28,2.0,350,0,0,1,chassis,Left seat cross tube (N12-N13)
+C7,28,2.0,350,0,0,1,chassis,Right seat cross tube (N14-N15)
+C8,28,2.0,400,0,0,1,chassis,Seat front cross tube (N13-N14)
+C9,28,2.0,400,0,0,1,chassis,Seat rear cross tube (N16-N17)
+C10,28,2.0,350,0,0,1,chassis,Left rear cross tube (N18-N19)
+C11,28,2.0,350,0,0,1,chassis,Right rear cross tube (N20-N21)
+C12,28,2.0,400,0,0,1,chassis,Rear cross tube main (N19-N20)
+E1,28,2.0,200,0,0,1,engine_mount,Left engine mount rail
+E2,28,2.0,200,0,0,1,engine_mount,Right engine mount rail
+E3,28,2.0,300,0,0,1,engine_mount,Engine mount cross tube
+FB,25,1.5,1100,120,100,1,bumper,Front bumper hoop - bent U-shape
+RB,25,1.5,900,120,100,1,bumper,Rear bumper hoop - bent U-shape
+NL,25,1.5,500,0,0,1,bumper,Left nerf bar
+NR,25,1.5,500,0,0,1,bumper,Right nerf bar
+NS1,25,1.5,40,0,0,2,bumper,Left nerf bar stand-off stubs
+NS2,25,1.5,40,0,0,2,bumper,Right nerf bar stand-off stubs
+SC,28,2.0,50,0,0,1,steering,Steering column stub at N9 (25 deg angle)
